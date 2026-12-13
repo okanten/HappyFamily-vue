@@ -3,30 +3,30 @@ import { createStore, Store } from 'vuex'
 import { Mutations, mutations } from '@/store/mutations'
 
 export interface State {
-  defaultValue: string,
-  gameId: string,
-  gameIdPassword: string,
-  hasSubmittedWord: boolean,
-  hasLockedGame: boolean,
-  submittedWords: Array<string>,
-  instanceUrl: string,
-  apiUrl: string,
+    defaultValue: string,
+    gameId: string,
+    gameIdPassword: string,
+    hasSubmittedWord: boolean,
+    hasLockedGame: boolean,
+    submittedWords: Array<string>,
+    instanceUrl: string,
+    apiUrl: string,
 }
 
 export const key: InjectionKey<Store<State>> = Symbol()
 
 export const store = createStore<State>({
-  state: {
-    defaultValue: 'loading...',
-    gameId: '',
-    gameIdPassword: '',
-    hasSubmittedWord: false,
-    hasLockedGame: false,
-    submittedWords: [],
-    instanceUrl: 'https://rusa.no/',
-    apiUrl: 'https://api.rusa.no'
-  },
-  mutations,
+    state: {
+        defaultValue: 'loading...',
+        gameId: '',
+        gameIdPassword: '',
+        hasSubmittedWord: false,
+        hasLockedGame: false,
+        submittedWords: [],
+        instanceUrl: 'https://lykkeligfamilie.net/',
+        apiUrl: 'https://api.lykkeligfamilie.net'
+    },
+    mutations,
 })
 
 
